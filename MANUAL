@@ -1,0 +1,96 @@
+STATE TRANSITION TECHNIQUE:
+       state transition testing is a black-box software testing that verifies the behaviour of the system between diffrent states in response to specific inputs.This 
+technique is useful for system where outputs depends not only on current input and also previous states.
+CORE CONCEPTS:
+STATE:a condition of the system at a specific time,Ex:logged in,logged out
+EVENT: a action that changes the previous state.Ex:entering credentials
+TRANSITION:action that move from one state to another based on event.EX:Enter password
+ACTION:the system response after the transaction happens.Ex:displaying successful message.
+ADVANTAGES:
+Helps identify missing transitions.
+Covers valid and invalid scenarios.
+Improves system behavior validation.
+
+WHITEBOX TESTING:
+White Box Testing is a software testing technique in which the tester verifies the internal structure, logic, and code of the application.It is also called Structural
+Testing, Glass Box Testing, or Clear Box Testing.White Box Testing is testing performed by examining the program’s internal code, paths, conditions, and logic flow to 
+ensure they work correctly.
+STATEMENT COVERAGE:I this technique goal is to execute all the statement atleast only once.
+BRANCH COVERAGE:It focuses on testing thedecision points on the code.
+CONDITION COVERAGE:In this condition it check the boolean condition as true or false.
+MULTIPLE CONDITION COVERAGE:In this techniquw, all the combinations of the possible outcomes of conditions to be executed atleast once
+BASIS PATH TESTING:It control flow graphs are made from code and then cyclometic complexity is calculated.
+LOOP TESTING:It validates loops for zero, one, and multiple iterations.
+ADVANTAGES:
+Finds logical errors early.
+Improves code quality.
+Optimizes code performance.
+Ensures complete code coverage.
+
+
+ADVANTAGES AND DISADVANTAGES OF EXPERIENCE BASED TESTING:
+
+
+             ADVANTAGES                                                                DDISADVANTAGES
+    Quick Testing                                                             Depends on Tester Skill
+Finds Hidden Defects                                                          No Proper Documentation
+Tester can dynamically change testing                                         Beginners may miss important scenarios.
+based on system behavior. 
+Effective when requirements are incomplete                                    No clear metrics to ensure full testing coverage.
+or frequently changing
+Based on practical user behavior and past defects.                            Important cases may be overlooked without formal techniques.
+
+
+DEFECT LIFECYCLE:
+The Defect Lifecycle is the process through which a defect goes through different stages from identification to closure during software testing.It describes
+how a defect is reported, tracked, fixed, verified, and closed.
+STAGES:
+New:Tester finds a defect and logs it in the defect tracking tool.
+Assigned:Defect is assigned to a developer by the Test Lead/Manager.
+Open:Developer starts analyzing and working on the defect.
+Fixed:Developer fixes the issue and updates status as fixed.
+Retest:Tester retests the application to verify the fix.
+Verified:Tester confirms the defect is resolved.
+Closed:Defect is closed if working correctly.
+
+FLOW DIAGRAM:
+
+                                    |  NEW |
+                                        |
+                                        v
+                                |   ASSIGNED  |
+                                        |
+                                        V
+                                  |  OPEN  |
+                                        |
+                                        V
+                                     |FIXED|
+                                        |
+                                        V
+                                    |RETEST|
+                                        |
+                                        V
+          --------------------------------------------------------
+          |                                                       |
+          V                                                       V
+    |VERIFIED|                                                 |NOT VERIFIED|
+         |------------------>|CLOSED|<------------------------------|     
+
+
+
+TEST METRICS:
+Test Metrics are quantitative measures used to evaluate the progress, quality, productivity, and effectiveness of software testing activities.
+Types of Test Metrics:
+Process Metrics – Measure testing process efficiency Example: Test execution rate
+Product Metrics – Measure product quality Example: Defect density
+Project Metrics – Measure project status Example: Test completion percentage|
+Test Pyramid:
+test Pyramid is a model that shows the ideal distribution of different types of automated tests.
+
+Levels of Test Pyramid:
+            |END-TO-END|
+              | INTEGRATION     |
+      |        UNIT       |
+
+
+
